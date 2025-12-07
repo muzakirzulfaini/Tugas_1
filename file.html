@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Halaman HTML</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      header {
+        background: #333;
+        color: #fff;
+        padding: 15px;
+      }
+      header ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+        gap: 20px;
+        justify-content: flex-end;
+      }
+      header ul li {
+        cursor: pointer;
+      }
+      section {
+        padding: 30px;
+      }
+      .flex {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+      }
+      .biodata-table td {
+        border: 1px solid #000;
+        padding: 20px;
+        text-align: center;
+      }
+      .biodata-table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+      .porto-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+      }
+      .porto-table th,
+      .porto-table td {
+        border: 1px solid #000;
+        padding: 15px;
+        text-align: left;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- SECTION 1: MENU -->
+    <header>
+      <ul>
+        <li>Header</li>
+        <li>biodata</li>
+        <li>portofolio</li>
+      </ul>
+    </header>
+
+    <!-- SECTION 2: Judul kiri & gambar kanan -->
+    <section class="flex">
+      <div>
+        <h1>Selamat Datang Di Website Saya</h1>
+        <p>
+          Ini adalah contoh header dengan dua kolom. kolom kiri berisi texs
+          seperti ini.
+        </p>
+        <button>Pelajari lebih lanjut</button>
+      </div>
+      <img
+        src="https://via.placeholder.com/600x400"
+        alt="Gambar"
+        style="width: 600px; height: 400px"
+      />
+    </section>
+
+    <!-- SECTION 3: Biodata 6 box menggunakan TABEL -->
+    <section>
+      <h2 style="text-align: center">About me</h2>
+      <p style="text-align: center; margin-bottom: 60px">
+        A brief introduction about myself
+      </p>
+      <table class="biodata-table">
+        <tr>
+          <td>MUZAKIR ZULFAINI</td>
+          <td>20 Tahun</td>
+          <td>
+            JL.H.SAIKIN NO.16, KEL.PONDOK PINANG, KEC.KEBAYORAN LAMA,
+            KOTA.JAKARTA SELATAN
+          </td>
+        </tr>
+        <tr>
+          <td>Olahraga : futsal, bola dan workout, Bermain game strategi</td>
+          <td>freelance</td>
+          <td>muzakirzulfaini1201@gmail.com</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- SECTION 4: Portofolio modern menggunakan HTML TABLE -->
+    <section>
+      <h2 style="text-align: center; margin-bottom: 25px">Portofolio</h2>
+
+      <style>
+        .card-porto {
+          border: none;
+          border-radius: 15px;
+          overflow: hidden;
+          background: #fff;
+          box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+          transition: 0.3s;
+        }
+        .card-porto:hover {
+          transform: translateY(-8px);
+          box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+        }
+        .card-porto img {
+          width: 100%;
+          display: block;
+        }
+        .card-body {
+          padding: 15px;
+        }
+        .card-body h4 {
+          margin: 10px 0 5px;
+        }
+        .porto-table-modern {
+          width: 100%;
+          border-collapse: separate;
+          border-spacing: 25px;
+          text-align: center;
+        }
+      </style>
+
+      <table class="porto-table-modern">
+        <tr>
+          <td>
+            <div class="card-porto">
+              <img src="https://via.placeholder.com/350x200" />
+              <div class="card-body">
+                <h4>Proyek 1</h4>
+                <p>Deskripsi proyek 1 yang lebih modern.</p>
+              </div>
+            </div>
+          </td>
+          <td>
+            <div class="card-porto">
+              <img src="https://via.placeholder.com/350x200" />
+              <div class="card-body">
+                <h4>Proyek 2</h4>
+                <p>Deskripsi proyek 2 yang lebih modern.</p>
+              </div>
+            </div>
+          </td>
+          <td>
+            <div class="card-porto">
+              <img src="https://via.placeholder.com/350x200" />
+              <div class="card-body">
+                <h4>Proyek 3</h4>
+                <p>Deskripsi proyek 3 yang lebih modern.</p>
+              </div>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </section>
+  </body>
+</html>
